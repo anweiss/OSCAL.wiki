@@ -1,0 +1,13 @@
+# Instructions for Setting Up Dev Environment
+
+* For Mac OS X, see instructions [here](https://jekyllrb.com/docs/installation/macos/).
+* Leverage Homebrew to install the Ruby environment
+* Update the bash config
+
+export GEM_HOME=$HOME/gems
+export PATH=$HOME/gems/bin:$PATH
+
+* Make sure the .bashrc is updated from the above before install the gems
+* Then run, gem install jekyll bundler //should work without sudo
+
+
