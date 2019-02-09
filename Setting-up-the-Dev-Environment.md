@@ -16,5 +16,10 @@ Launching the App
 * From the docs_jekyll_uswds folder
 * run the following command, bundle exec jekyll serve
 
+Build the Site
+
+* bundle exec jekyll build
+* static files compile to the _sites folder
+
 
 
