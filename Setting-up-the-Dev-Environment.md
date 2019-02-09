@@ -11,12 +11,12 @@ export PATH=$HOME/gems/bin:$PATH
 * Make sure the .bashrc is updated from the above before install the gems
 * Then run, gem install jekyll bundler //should work without sudo
 
-Launching the App
+## Launching the App
 
 * From the docs_jekyll_uswds folder
 * run the following command, bundle exec jekyll serve
 
-Build the Site
+## Build the Site
 
 * bundle exec jekyll build
 * static files compile to the _sites folder
